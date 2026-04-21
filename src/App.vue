@@ -1,7 +1,7 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import DataDisplay from './components/DataDisplay.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <DataDisplay />
 </template>
